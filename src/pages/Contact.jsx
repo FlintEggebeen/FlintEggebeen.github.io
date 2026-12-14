@@ -61,7 +61,7 @@ export default function Contact() {
             </a>
             <button
               onClick={copyEmail}
-              className="px-4 py-3 rounded-lg font-semibold border border-(--bordercolor) text-(--text) hover:border-(--accent) hover:text-(--accent)"
+              className="px-4 py-3 rounded-lg font-semibold border border-(--bordercolor) text-(--text) hover:border-(--accent) hover:text-(--accent-soft)"
             >
               {copied ? t("contact.copied") : t("contact.copy")}
             </button>

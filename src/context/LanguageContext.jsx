@@ -16,6 +16,12 @@ export const translations = {
     "home.cta.story": "Mijn verhaal",
     "home.cta.contact": "Neem contact op",
     "home.location": "OUDENDIJK, NB",
+    "home.photo.alt": "Flint loopt de trappen af voor een paleis",
+    "home.role": "XR developer — Grafisch Lyceum Utrecht",
+    "home.work.title": "Geselecteerd werk",
+    "home.work.all": "Alle projecten",
+    "home.contact.title": "Laten we iets bouwen.",
+    "cursor.view": "Bekijk",
 
     // About
     "about.title": "Mijn Verhaal",
@@ -67,6 +73,12 @@ export const translations = {
     "home.cta.story": "My story",
     "home.cta.contact": "Get in touch",
     "home.location": "OUDENDIJK, NB",
+    "home.photo.alt": "Flint walking down the steps in front of a palace",
+    "home.role": "XR developer — Grafisch Lyceum Utrecht",
+    "home.work.title": "Selected work",
+    "home.work.all": "All projects",
+    "home.contact.title": "Let's build something.",
+    "cursor.view": "View",
 
     // About
     "about.title": "My Story",

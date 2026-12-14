@@ -32,7 +32,7 @@ export default function ProjectPage() {
             <ProjectHeader project={project} />
 
             <div className="container mx-auto px-4 pt-8 pb-16 space-y-16">
-                <Link to="/projects" className="inline-block text-(--muted) hover:text-(--accent) transition-colors">
+                <Link to="/projects" className="inline-block text-(--muted) hover:text-(--accent-soft) transition-colors">
                     ← {t("projects.back")}
                 </Link>
                 <ProjectInfo project={project} />

@@ -12,7 +12,7 @@ export default function ProjectMechanics({ mechanics }) {
         {mechanics.map((mechanic) => (
           <article key={mechanic.subtitle} className="grid gap-6 lg:grid-cols-2 items-start">
             <div>
-              <h3 className="text-xl font-semibold text-(--accent) mb-3">{mechanic.subtitle}</h3>
+              <h3 className="text-xl font-semibold text-(--accent-soft) mb-3">{mechanic.subtitle}</h3>
               <p className="text-(--muted) leading-relaxed mb-4">{mechanic.description}</p>
               {mechanic.image && (
                 <img src={mechanic.image} alt={mechanic.subtitle} className="w-full rounded-lg border border-(--bordercolor)" />

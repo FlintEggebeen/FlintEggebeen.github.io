@@ -49,7 +49,7 @@ export default function Projects() {
                 className={`px-4 py-2 rounded-lg font-semibold transition-all duration-300 ${
                   selectedTags.includes(tag)
                     ? "bg-(--accent) text-(--accent-text) shadow-lg"
-                    : "bg-(--surface) text-(--text) border border-(--bordercolor) hover:border-(--accent) hover:text-(--accent)"
+                    : "bg-(--surface) text-(--text) border border-(--bordercolor) hover:border-(--accent) hover:text-(--accent-soft)"
                 }`}
               >
                 {tag}
