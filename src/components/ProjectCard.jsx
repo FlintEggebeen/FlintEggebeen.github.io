@@ -8,7 +8,6 @@ export default function ProjectCard({ project }) {
   return (
     <Link
       ref={tiltRef}
-      data-cursor="view"
       to={`/projects/${project.id}`}
       className="group block bg-(--surface) rounded-lg overflow-hidden border border-(--bordercolor) hover:border-(--accent) transition-[border-color,box-shadow] duration-300 hover:shadow-lg cursor-pointer">
 

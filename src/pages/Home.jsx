@@ -3,7 +3,7 @@ import { siteConfig } from "../siteConfig";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import { useMagnetic } from "../hooks/usePointerEffects";
-import PointCloudScan from "../components/PointCloudScan";
+import DotField from "../components/DotField";
 import projectData from "../data/projectdata.json";
 
 // Kleine HUD-hoekjes (zoals de zoeker van een camera / headset)
@@ -60,35 +60,34 @@ export default function Home() {
 
   return (
     <>
-      {/* ---------- HERO: volumetrische scan ---------- */}
+      {/* ---------- HERO: interactief stippenveld ---------- */}
       <section className="relative isolate overflow-hidden h-svh min-h-[640px] bg-(--bg) text-(--text)">
-        {/* Subtiel XR-raster op de achtergrond */}
-        <div aria-hidden="true" className="xr-grid absolute inset-0 -z-20" />
-        <div aria-hidden="true" className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_70%_45%,rgba(99,156,197,0.18),transparent_60%)]" />
+        <div aria-hidden="true" className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_50%_45%,rgba(99,156,197,0.16),transparent_65%)]" />
 
-        <PointCloudScan src={siteConfig.heroImage} onReady={setPoints} className="absolute inset-0 -z-10 w-full h-full" />
+        {/* Stippenveld als achtergrond: de stippen wijken weg voor je muis */}
+        <DotField onReady={setPoints} className="absolute inset-0 -z-10 w-full h-full" />
 
-        {/* HUD-kader rond de scan (desktop) */}
-        <div aria-hidden="true" className="hidden lg:block absolute left-[52%] right-[5%] top-[16%] bottom-[18%] pointer-events-none select-none">
+        {/* Leesbaarheid: navy verloop achter de tekst (links op desktop, onderin op telefoon) */}
+        <div aria-hidden="true" className="hidden lg:block absolute inset-0 -z-[5] pointer-events-none bg-gradient-to-r from-(--bg)/70 via-(--bg)/15 to-transparent" />
+        <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 lg:h-1/3 -z-[5] pointer-events-none bg-gradient-to-t from-(--bg) via-(--bg)/70 to-transparent" />
+
+        {/* HUD-kader rond het hele scherm (zoals de zoeker van een headset/camera) */}
+        <div aria-hidden="true" className="absolute top-[76px] bottom-4 left-3 right-3 md:left-5 md:right-5 pointer-events-none select-none">
           <Corner className="top-0 left-0 border-t border-l" />
           <Corner className="top-0 right-0 border-t border-r" />
           <Corner className="bottom-0 left-0 border-b border-l" />
           <Corner className="bottom-0 right-0 border-b border-r" />
-          <span className="absolute -top-6 left-0 font-mono text-[10px] tracking-[0.2em] text-(--stone)">SCAN_01 / VOLUMETRIC</span>
-          <span className="absolute -top-6 right-0 flex items-center gap-2 font-mono text-[10px] tracking-[0.2em] text-(--stone)">
-            <span className="w-1.5 h-1.5 rounded-full bg-(--accent) animate-pulse" /> LIVE
-          </span>
-          <span className="absolute -bottom-6 left-0 font-mono text-[10px] tracking-[0.2em] text-(--stone)">
-            {points ? `${points.toLocaleString("en-US")} PTS` : "LOADING…"}
-          </span>
-          <span className="absolute -bottom-6 right-0 font-mono text-[10px] tracking-[0.2em] text-(--stone)">DEPTH ● ON</span>
+          <div className="hidden sm:flex absolute top-3 right-6 flex-col items-end gap-1.5 font-mono text-[10px] tracking-[0.2em] text-(--stone)">
+            <span className="flex items-center gap-2">
+              FIELD_01 / INTERACTIVE
+              <span className="w-1.5 h-1.5 rounded-full bg-(--accent) animate-pulse" /> LIVE
+            </span>
+            <span>{points ? `${points.toLocaleString("en-US")} PTS` : "LOADING…"} · MOVE YOUR CURSOR</span>
+          </div>
         </div>
 
         {/* Tekst: links op desktop, onderin op telefoon */}
         <div className="relative h-full pt-24 pb-8 px-6 md:px-12 lg:px-16 flex flex-col justify-end lg:justify-between lg:w-1/2">
-          {/* Leesbaarheid op telefoon: verloop onder de tekst */}
-          <div aria-hidden="true" className="lg:hidden absolute inset-x-0 bottom-0 h-[70%] -z-10 bg-gradient-to-t from-(--bg) via-(--bg)/90 to-transparent" />
-
           <p className="hidden lg:flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-(--stone)">
             <span className="w-1.5 h-1.5 rounded-full bg-(--accent)" aria-hidden="true" />
             {t("home.role")}
@@ -150,7 +149,6 @@ export default function Home() {
             <li key={p.id} className="border-b border-(--bordercolor)">
               <Link
                 to={`/projects/${p.id}`}
-                data-cursor="view"
                 onMouseEnter={() => setHovered(p)}
                 className="group grid grid-cols-[2.5rem_1fr] md:grid-cols-[4rem_1fr_auto] items-baseline gap-x-4 gap-y-2 py-7 md:py-9"
               >

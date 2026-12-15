@@ -3,7 +3,6 @@ export const siteConfig = {
   role: "XR Developer",
   tagline: "XR Developer | Grafisch Lyceum Utrecht",
   aboutImage: "/images/MijnFoto.jpg",
-  heroImage: "/images/hero-bg.jpg",
   cv: "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
 
   socials: {

@@ -60,7 +60,7 @@ export default function Header() {
         isVisible ? "translate-y-0" : "-translate-y-full"
       } ${isHome && isAtTop ? "bg-transparent border-b border-transparent" : "bg-(--bg) border-b border-(--bordercolor)"}`}
     >
-      <nav className="px-5 md:px-10 xl:px-14 py-3 flex items-center justify-between gap-4">
+      <nav className="px-4 sm:px-5 md:px-10 xl:px-14 py-3 flex items-center justify-between gap-2 sm:gap-4">
         {/* Logo: rood vierkantje + naam (naam alleen zichtbaar vanaf sm) */}
         <Link
           to="/"
@@ -72,7 +72,7 @@ export default function Header() {
           <span className="hidden sm:inline text-sm font-semibold tracking-tight">Flint Eggebeen</span>
         </Link>
 
-        <div className="flex items-center gap-3 sm:gap-5">
+        <div className="flex items-center gap-1.5 sm:gap-5">
           <Link to="/" onClick={scrollToTop} className={`${linkClass("/")} max-md:hidden`}>
             {t("nav.home")}
             {activeDot("/")}
@@ -90,7 +90,7 @@ export default function Header() {
           <Link
             to="/contact"
             onClick={scrollToTop}
-            className={`inline-flex items-center min-h-11 px-4 rounded-md text-sm font-semibold transition-colors ${
+            className={`inline-flex items-center min-h-11 px-3 sm:px-4 rounded-md text-sm font-semibold transition-colors ${
               isActive("/contact") ? "bg-(--accent) text-(--accent-text)" : "bg-(--text) text-(--bg) hover:bg-white"
             }`}
           >

@@ -63,25 +63,3 @@ h1, h2, h3, h4, h5, h6 {
 .profile-image {
   transform-origin: top center;
 }
-
-/* ---------- Homepage: subtiel XR-raster achter de scan ---------- */
-.xr-grid {
-  background-image:
-    linear-gradient(to right, rgba(99, 156, 197, 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(99, 156, 197, 0.07) 1px, transparent 1px);
-  background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse at 70% 50%, #000 20%, transparent 75%);
-  mask-image: radial-gradient(ellipse at 70% 50%, #000 20%, transparent 75%);
-}
-
-/* ---------- Eigen cursor (alleen met een echte muis, gezet door CustomCursor) ---------- */
-html.custom-cursor,
-html.custom-cursor * {
-  cursor: none;
-}
-html.custom-cursor input,
-html.custom-cursor textarea,
-html.custom-cursor select,
-html.custom-cursor [contenteditable="true"] {
-  cursor: text;
-}
