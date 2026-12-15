@@ -19,7 +19,7 @@ export const translations = {
     "home.role": "XR developer — Grafisch Lyceum Utrecht",
     "home.work.title": "Geselecteerd werk",
     "home.work.all": "Alle projecten",
-    "home.contact.title": "Laten we iets bouwen.",
+    "home.contact.title": "Stuur me een bericht.",
 
     // About
     "about.title": "Mijn Verhaal",
@@ -36,6 +36,9 @@ export const translations = {
     // Projects
     "projects.title": "Mijn Projecten",
     "projects.empty": "Geen projecten met deze tags gevonden.",
+    "projects.all": "Alle",
+    "projects.view": "Bekijk project",
+    "projects.featured": "Uitgelicht",
     "projects.role": "Rol",
     "projects.timeline": "Tijdlijn",
     "projects.about": "Over dit project",
@@ -74,7 +77,7 @@ export const translations = {
     "home.role": "XR developer — Grafisch Lyceum Utrecht",
     "home.work.title": "Selected work",
     "home.work.all": "All projects",
-    "home.contact.title": "Let's build something.",
+    "home.contact.title": "Send me a message.",
 
     // About
     "about.title": "My Story",
@@ -91,6 +94,9 @@ export const translations = {
     // Projects
     "projects.title": "My Projects",
     "projects.empty": "No projects found with these tags.",
+    "projects.all": "All",
+    "projects.view": "View project",
+    "projects.featured": "Featured",
     "projects.role": "Role",
     "projects.timeline": "Timeline",
     "projects.about": "About this project",

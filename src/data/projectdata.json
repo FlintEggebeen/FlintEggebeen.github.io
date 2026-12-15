@@ -61,6 +61,7 @@
     },
     {
       "id": "fishy-fish",
+      "featured": true,
       "title": "Fishy Fish",
       "tagline": "Een relaxing underwater adventure game.",
       "description": "Fishy Fish is een ontspannend spel waarin je door een prachtige onderwaterwereld zwemt. Het doel was om een game te maken die een rustgevend en meditatief gevoel geeft, in tegenstelling tot stressvolle arcade games.\n\nDe focus lag op smooth beweging, mooie visuels en een interessante onderwater omgeving. Ik leerde veel over particle effects, water shaders en hoe je een relaxende gameplay loop ontwerpt.\n\nHet project toonde mij dat niet alle games hoog-intensity adrenaline hoeven te zijn - soms is subtiliteit en beauty net zo satisfying.",
